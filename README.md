@@ -1,0 +1,125 @@
+<div align="center">
+
+<img src="docs/screenshots/splash-light.png" width="240" alt="ulimit splash screen: a yellow comic star with a big U on a red background">
+
+# ulimit
+
+**Screen time, on your terms.**
+
+See where your phone time goes, set limits you choose yourself, and get a nudge at the right moment.<br>
+For Android, in a comic-book look. No account, no server.
+
+[**Download the APK**](../../releases/latest) · [How to install](#install)
+
+</div>
+
+## See your day at a glance
+
+<p align="center">
+  <img src="docs/screenshots/today-light.png" width="250" alt="Today screen: 3h 42m of a 4h goal, 87 pickups, a chart by hour and top apps">
+  <img src="docs/screenshots/insights-light.png" width="250" alt="Insights screen: a week of screen time, streak and limits kept">
+  <img src="docs/screenshots/history-light.png" width="250" alt="History screen: a calendar with each day marked within or over the goal">
+</p>
+
+- **Today:** your total against your daily goal, how often you pick up your phone, and your top apps.
+- **Insights:** your week in plain words, such as "61% of your TikTok time was after 10 PM".
+- **History:** a calendar that shows which days stayed within your goal.
+
+## Set limits that work for you
+
+<p align="center">
+  <img src="docs/screenshots/limits-light.png" width="250" alt="Limits screen: daily limits for TikTok, YouTube, Facebook and games">
+  <img src="docs/screenshots/pause-limit-light.png" width="250" alt="Pause screen: time for a break, with buttons to close TikTok or take 5 more minutes">
+  <img src="docs/screenshots/pause-intention-light.png" width="250" alt="A question before opening TikTok: what are you here for?">
+</p>
+
+- **Daily limits** for one app or a whole group, with a warning before you get there.
+- **You choose what happens at the limit:** a quiet notification, a nudge, a pause screen, or a strict block until tomorrow.
+- **"What are you here for?"** asks before you open an app you picked, then times that visit.
+- **Schedules** for bedtime, work or class.
+
+## Stay focused, keep your streak
+
+<p align="center">
+  <img src="docs/screenshots/focus-run-light.png" width="250" alt="Focus session: 19 minutes left of 25, with TikTok and YouTube paused">
+  <img src="docs/screenshots/goals-light.png" width="250" alt="Goals screen: weekly goals, a 6-day streak and badges">
+  <img src="docs/screenshots/today-dark.png" width="250" alt="Today screen in the dark theme">
+</p>
+
+- **Focus sessions** pause the apps that distract you.
+- **Goals, streaks and badges** for the days you keep to your plan.
+- **Break reminders** after a long stretch, and a daily cap so reminders never pile up.
+- **Home screen widgets**, and light and dark themes.
+
+<sub>Screenshots show sample data.</sub>
+
+## Everything it does
+
+**Know your habits**
+- Time, opens and longest session for every app, by day, week or month
+- Pickups, and the hours you use your phone most
+- Trends, and a split of your time by group
+- App tags: mark apps as drain, neutral or productive, and see how your time splits
+- Sleep view: your last use before sleep, your first use after it, and your phone-free hours
+
+**Limits and blocking**
+- Daily limits per app or per group. In a group, each app gets its own minutes
+- Early warning, normally at 80%
+- Four styles at the limit: quiet, nudge, pause screen or strict
+- "5 more minutes", once a day, on the pause screen
+- Notification muting for apps that are blocked. Calls and alarms always get through
+- Schedules that block apps or only remind you
+- Alternatives: the pause screen suggests something you'd rather do, such as a walk
+- Bonus time: earn extra minutes through focus sessions and productive apps
+
+**Reminders that respect you**
+- Break reminders after long use
+- A daily summary in the evening
+- A daily maximum, with a wait between reminders
+- Quiet hours, and silence during calls, navigation and Do Not Disturb
+- A list of apps that never get warnings or break reminders
+- Notes on unusual days, and at hours when you tend to stay long
+
+**Focus and motivation**
+- Focus sessions with a timer, with an optional strict mode that has no skip
+- Goals, streaks and badges
+- Four widgets: Today, App limit, Focus and Glance
+
+**Your data**
+- Export and import everything as a database file or JSON
+- Automatic backups to a folder you pick, every 1 to 14 days
+- A safety copy before every import, so you can undo it
+- SQL console, for asking your own questions of your data
+
+## Your data stays on your phone
+
+ulimit sees which app is open and for how long. It never reads your screen, your messages or what you type.
+Everything is kept in one file on your phone, and you can export it or back it up whenever you like.
+
+## Install
+
+You need a phone with **Android 10 or newer**.
+
+1. On your phone, [download the latest APK](../../releases/latest).
+2. Open the file. If Android asks, allow your browser or file manager to install unknown apps.
+3. Tap **Install**, then open ulimit.
+4. Follow the setup. It takes you to each permission:
+
+| Permission | Why ulimit asks |
+|---|---|
+| Notifications | To warn you near a limit and remind you to take breaks |
+| Usage access | To measure time per app. Nothing can be measured without it |
+| Display over other apps | To show the pause screen. Skip it to get notifications only |
+| Notification access (optional, in Settings later) | To mute notifications from blocked apps. ulimit never sees the text |
+
+5. Pick your first limits, and you're set.
+
+**Updating?** Install the new APK over the old one. Your data stays.
+
+### If something isn't working
+
+- **A permission switch is greyed out:** open your phone's Settings → Apps → ulimit → ⋮ → **Allow restricted settings**, then try again.
+- **Reminders stop arriving:** some phones close apps in the background. Set ulimit's battery use to **Unrestricted**.
+- **Changing phones:** export a backup in ulimit's Settings first, then import it on the new phone. Uninstalling the app deletes its data.
+
+There is a full guide inside the app, under **Settings → Help**.
