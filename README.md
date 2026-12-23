@@ -53,7 +53,7 @@ For Android, in a comic-book look. No account, no server.
 </p>
 
 - **Focus sessions** pause the apps that distract you.
-- **Goals, streaks and badges** for the days you keep to your plan.
+- **Goals, streaks and 16 badges** for the days you keep to your plan. Badges you earn are yours to keep.
 - **Break reminders** after a long stretch, and a daily cap so reminders never pile up.
 - **Home screen widgets**, and light and dark themes.
 
@@ -89,7 +89,7 @@ For Android, in a comic-book look. No account, no server.
 
 **Focus and motivation**
 - Focus sessions with a timer, with an optional strict mode that has no skip
-- Goals, streaks and badges
+- Goals, streaks and 16 badges, such as Weekend hero, Time saver and Sleep guard
 - Four widgets: Today, App limit, Focus and Glance
 
 **Your data**
