@@ -29,18 +29,19 @@ For Android, in a comic-book look. No account, no server.
 ## Set limits that work for you
 
 <p align="center">
-  <img src="docs/screenshots/limits-light.png" width="250" alt="Limits screen: daily limits for TikTok, YouTube, Facebook and games">
+  <img src="docs/screenshots/limits-light.png" width="250" alt="Limits screen: limits for TikTok, YouTube, Facebook and Instagram, and when each app is available again">
   <img src="docs/screenshots/group-light.png" width="250" alt="Social group: 2h 56m today, a limit of 1h 30m for each app, and how close each app is to it">
 </p>
 
 <p align="center">
-  <img src="docs/screenshots/pause-limit-light.png" width="250" alt="Pause screen: time for a break, with buttons to close TikTok or take 5 more minutes">
+  <img src="docs/screenshots/pause-limit-light.png" width="250" alt="Pause screen: time for a break, available again at 6 AM, with buttons to close TikTok or take 5 more minutes">
   <img src="docs/screenshots/pause-intention-light.png" width="250" alt="A question before opening TikTok: what are you here for?">
 </p>
 
 - **Daily limits** for one app or a whole group, with a warning before you get there.
 - **Groups** such as Social or Games: see every app in one, set one limit for all of them, and add apps in one go.
-- **You choose what happens at the limit:** a quiet notification, a nudge, a pause screen, or a strict block until tomorrow.
+- **You choose what happens at the limit:** a quiet notification, a nudge, a pause screen, or a strict block until the app is available again.
+- **You choose when it's available again:** every day at a time you pick, or after a wait such as 3 hours.
 - **"What are you here for?"** asks before you open an app you picked, then times that visit.
 - **Schedules** for bedtime, work or class.
 
@@ -72,7 +73,8 @@ For Android, in a comic-book look. No account, no server.
 - Daily limits per app or per group. In a group, each app gets its own minutes
 - Early warning, normally at 80%
 - Four styles at the limit: quiet, nudge, pause screen or strict
-- "5 more minutes", once a day, on the pause screen
+- Available again at a set time each day (12 AM unless you change it), or 30 minutes to 24 hours after you reach the limit
+- "5 more minutes" on the pause screen, once until the limit starts over
 - Notification muting for apps that are blocked. Calls and alarms always get through
 - Schedules that block apps or only remind you
 - Alternatives: the pause screen suggests something you'd rather do, such as a walk
