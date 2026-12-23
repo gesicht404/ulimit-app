@@ -24,7 +24,7 @@ For Android, in a comic-book look. No account, no server.
 - **Today:** your total against your daily goal, how often you pick up your phone, and your top apps.
 - **Insights:** your week by day, your streak, limits kept, and how your time was split.
 - **Notifications:** tap the bell on Today, Insights or Limits for what stood out, such as "61% of your TikTok time was after 10 PM", and the reminders you got.
-- **History:** a calendar that shows which days stayed within your goal.
+- **History:** a calendar that shows which days stayed within your goal. Tap any day, in any month, to see its apps, pickups and hours.
 
 ## Set limits that work for you
 
