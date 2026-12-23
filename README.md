@@ -23,6 +23,7 @@ For Android, in a comic-book look. No account, no server.
 
 - **Today:** your total against your daily goal, how often you pick up your phone, and your top apps.
 - **Insights:** your week in plain words, such as "61% of your TikTok time was after 10 PM".
+- **Notifications:** tap the bell for what stood out this week and the reminders you got.
 - **History:** a calendar that shows which days stayed within your goal.
 
 ## Set limits that work for you
