@@ -22,8 +22,8 @@ For Android, in a comic-book look. No account, no server.
 </p>
 
 - **Today:** your total against your daily goal, how often you pick up your phone, and your top apps.
-- **Insights:** your week in plain words, such as "61% of your TikTok time was after 10 PM".
-- **Notifications:** tap the bell for what stood out this week and the reminders you got.
+- **Insights:** your week by day, your streak, limits kept, and how your time was split.
+- **Notifications:** tap the bell on Today, Insights or Limits for what stood out, such as "61% of your TikTok time was after 10 PM", and the reminders you got.
 - **History:** a calendar that shows which days stayed within your goal.
 
 ## Set limits that work for you
@@ -80,7 +80,7 @@ For Android, in a comic-book look. No account, no server.
 
 **Reminders that respect you**
 - Break reminders after long use
-- One insight a day, around 6 PM, often with a button to act on it. You can turn it off
+- New insights, together around 6 PM, often with a button to act on them. You can turn them off
 - A daily summary in the evening
 - A daily maximum, with a wait between reminders
 - Quiet hours, and silence during calls, navigation and Do Not Disturb
