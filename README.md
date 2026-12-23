@@ -79,6 +79,7 @@ For Android, in a comic-book look. No account, no server.
 
 **Reminders that respect you**
 - Break reminders after long use
+- One insight a day, around 6 PM, often with a button to act on it. You can turn it off
 - A daily summary in the evening
 - A daily maximum, with a wait between reminders
 - Quiet hours, and silence during calls, navigation and Do Not Disturb
