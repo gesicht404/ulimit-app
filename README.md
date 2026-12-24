@@ -21,7 +21,7 @@ For Android, in a comic-book look. No account, no server.
   <img src="docs/screenshots/history-light.png" width="250" alt="History screen: a calendar with each day marked within or over the goal">
 </p>
 
-- **Today:** your total against your daily goal, how often you pick up your phone, and your top apps.
+- **Today:** your total against your daily goal, how often you pick up your phone, and your top apps, each with its own icon in a comic frame.
 - **Insights:** your week by day, your streak, limits kept, and how your time was split.
 - **Notifications:** tap the bell on Today, Insights or Limits for what stood out, such as "61% of your TikTok time was after 10 PM", and the reminders you got.
 - **History:** a calendar that shows which days stayed within your goal. Tap any day, in any month, to see its apps, pickups and hours.
