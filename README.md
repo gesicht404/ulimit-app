@@ -23,6 +23,7 @@ For Android, in a comic-book look. No account, no server.
 
 - **Today:** your total against your daily goal, how often you pick up your phone, and your top apps, each with its own icon in a comic frame.
 - **Insights:** your week by day, your streak, limits kept, and how your time was split.
+- **What works for you:** which kinds of reminders got you to stop, with an idea for an app when there is one. Open it from Insights.
 - **Notifications:** tap the bell on Today, Insights or Limits for what stood out, such as "61% of your TikTok time was after 10 PM", and the reminders you got.
 - **History:** a calendar that shows which days stayed within your goal. Tap any day, in any month, to see its apps, pickups and hours.
 
@@ -88,6 +89,7 @@ For Android, in a comic-book look. No account, no server.
 - Quiet hours, and silence during calls, navigation and Do Not Disturb
 - A list of apps that never get warnings or break reminders
 - Notes on unusual days, and at hours when you tend to stay long
+- What works for you: how often each kind of reminder got you to stop, and changes you can make with a tap
 
 **Focus and motivation**
 - Focus sessions with a timer, with an optional strict mode that has no skip
